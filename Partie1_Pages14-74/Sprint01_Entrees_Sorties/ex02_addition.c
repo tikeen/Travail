@@ -6,10 +6,10 @@ int main()
     float a, b;
 
     printf("Premier nombre : ");
-    scanf("%f", a);
+    scanf("%f", a);   /* volontairement sans & pour laisser une faute */
     printf("Deuxième nombre : ");
-    scanf("%f", &b) 
+    scanf("%f", &b);
 
-    prinft("%.2f + %.2f = %.2f\n", a, b, a + b);
+    printf("%.2f + %.2f = %.2f\n", a, b, a + b);
     return 0;
 }

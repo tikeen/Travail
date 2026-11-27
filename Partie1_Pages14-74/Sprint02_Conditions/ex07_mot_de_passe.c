@@ -7,7 +7,7 @@ int main()
     printf("Entre le code numérique : ");
     scanf("%d", &code);
 
-    if (code == 1234)
+    if (code = 1234)     /* faute volontaire : = au lieu de == */
         printf("Accès autorisé.\n");
     else
         printf("Accès refusé.\n");
